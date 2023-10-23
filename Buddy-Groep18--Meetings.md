@@ -10,7 +10,12 @@ We waren alle 6 aanwezig voor deze meeting en omdat nog lang niet iedereen iets 
 ## Meeting 2 [online]
 ### Vrijdag 06-10 13:00
 We besloten deze meeting online te doen aangezien we allemaal geen lesuren hadden en sommige mensen (waaronder ik) dan 3X zolang zouden reizen voor 1 meeting. Jim was deze meeting helaas vergeten maar voor de rest verliep alles als normaal. We lieten weer onze tussentijdse itteraties zien en voortgangen en gaven elkaar daar feedback op. 
-Dit keer had ik mijn idee al iets uitgewerkt in Unity 20
+Dit keer had ik mijn idee al iets uitgewerkt in Unity 3D en kort na deze meeting werd dit mijn eerste iteratie, versie 0.1.
+
+/*🛑plak visual eerste itteratie*/
 
 ## Meeting 3 [fisiek]
 ### Vrijdag 20-10 12:30
+Deze meeting was niet iedereen aanwezig Jess had zich verslapen dus was niet optijd voor de meeting en Laurens was ziek maar wel online beschikbaar. Grotendeels van ons gropje had nu al een eerste of tweede itteratie die we aan elkaar konden laten zien en spelen. Ik had mijn itteratie een beetje gepolished en gepresenteert aan de andere die weinig toe te voegen hadden naast dat ik er gewoon een klein level/scenario omheen moest maken en misschien de feature zelf even te verbeteren.
+
+/*🛑plak visual gepolishte eerste itteratie*/
