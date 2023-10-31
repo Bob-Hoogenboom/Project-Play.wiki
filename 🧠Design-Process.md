@@ -22,6 +22,41 @@ De eerste dag van Project Play hadden we verschillende opdrachten waaronder het 
 </p>
 
 ### Werkwoord
+<section>
+<p>
+De volgende dag hebben we onze objecten geordend en verder waargenomen. Het was vreemd maar leuk om heel diep na te denken over de verbindingen en kennis die ik heb tussen/over deze objecten. Na enige reflectering op deze objecten was de bedoeling om werkwoorden te bedenken bij deze objecten. Een werkwoord wat het objecxt doet uit zichzelf en een ander werkwoord wat jij met het object kan doen.
+
+Item| Werkwoord 1| Werkwoord 2
+--- | --- | ---
+armband (Nike) | - | Omdoen
+armband (Sister) | Omarmen | -
+badeend | Praten | -
+Mok | - | Mokken
+fietslampje| Schijnen | Stelen
+tierap | Zippen | -
+inbus | Sleutellen | -
+veer | Dwarellen | -
+koekjes | - | Schanzen
+blikje | Werpen | -
+scart blok | - | Wiebellen
+bierdopje | - | Gooien
+
+Helaas heb ik nbiet alle items 2 werkwoorden kunnen geven*
+</p>
+
+<p>
+De derde dag hebben we allemaal woorden bedacht over onze objecten.
+Als eerst hebben we woorden gemnnaakt die gaan over de objecten via L.A.T.C.H.*
+<ul>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+
+*Location, Alphabet, Time, Category, Hierarchy 
+</p>
+</section>
 
 ### Expositie V1
 
@@ -35,7 +70,11 @@ De eerste dag van Project Play hadden we verschillende opdrachten waaronder het 
 
 <p>
 voor deze nieuwe iteratie wilde ik de beweging van de speler verbeteren zodat mijn feature goed toegankelijk werd voor spelers.
-door middel vanm Cinemachine en de simpele ingebouwde character controller van Unity kwam dit vrij gauw tot stand en bij de volgende uddy meeting had ik wat bugs gefixed en de hele mechanic van dingen oppakken en meenemen naar een andere plek volledig tot stand gebracht.
+door middel vanm Cinemachine en de simpele ingebouwde character controller van Unity kwam dit vrij gauw tot stand en bij [buddy meeting 4](https://github.com/Bob-Hoogenboom/Project-Play/wiki/Buddy-Groep--Meetings#meeting-4-fisiek) had ik wat bugs gefixed en de hele mechanic van dingen oppakken en meenemen naar een andere plek volledig tot stand gebracht.
 </p>
 
 <img src= 💀 >
+
+<p>
+
+</p>
