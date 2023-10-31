@@ -48,7 +48,25 @@ Helaas heb ik nbiet alle items 2 werkwoorden kunnen geven*
 De derde dag hebben we allemaal woorden bedacht over onze objecten.
 Als eerst hebben we woorden gemnnaakt die gaan over de objecten via L.A.T.C.H.*
 <ul>
-<li></li>
+<li>Allerdaags</li>
+<li>Veel gebruikt</li>
+<li>Standaard</li>
+<li>Normaal</li>
+<li>Bijzonder gewoon</li>
+<li>Ijzer</li>
+<li>Handig</li>
+<li>Meeneembaard</li>
+</ul>
+
+Daarna maakte we werkwoorden op basis van de woorden hierboven
+<ul>
+<li>Meenemen</li>
+<li>Kopen</li>
+<li>Pakken</li>
+<li>Glimmen</li>
+<li>Combineren</li>
+<li>Slijten</li>
+<li>Aangeven</li>
 <li></li>
 <li></li>
 <li></li>
