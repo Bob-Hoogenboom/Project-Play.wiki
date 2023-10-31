@@ -2,9 +2,22 @@
 
 <section>
 <P>
-De eerste week van Project play hebben we een heleboel stappen doorlopen die uiteindelijk hebben geleid tot 
+De eerste dag van Project Play hadden we verschillende opdrachten waaronder het zoeken naar 12 items. Ikzelf vond:
+<ul>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
 </p>
 </section>
+
 <p>
 
 <ul>
