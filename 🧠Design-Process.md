@@ -12,7 +12,7 @@ De eerste dag van Project Play hadden we verschillende opdrachten waaronder het 
 <li>🚨 Rood fietslampje</li>
 <li>🧶 Groene tierap</li>
 <li>🔑 Inbussleutel</li>
-<li>🪶 Klein veertje</li>
+<li>🐦 Klein veertje</li>
 <li>🍪 Zak koekjes</li>
 <li>🧃 Blauw 'Pepsi' blikje</li>
 <li>🔌 Scart blokje</li>
