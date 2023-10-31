@@ -1,5 +1,3 @@
-## Eerste week van Project Play:
-
 ### Vergaringen:
 <section>
 <P>
