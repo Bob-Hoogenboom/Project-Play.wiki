@@ -60,23 +60,43 @@ Als eerst hebben we woorden gemnnaakt die gaan over de objecten via L.A.T.C.H.*
 
 Daarna maakte we werkwoorden op basis van de woorden hierboven
 <ul>
-<li>Meenemen</li>
+<li>Meenemen [5]</li>
 <li>Kopen</li>
-<li>Pakken</li>
+<li>Pakken [7]</li>
 <li>Glimmen</li>
-<li>Combineren</li>
-<li>Slijten</li>
-<li>Aangeven</li>
-<li></li>
-<li></li>
-<li></li>
+<li>Combineren [8]</li>
+<li>Slijten [1]</li>
+<li>Aangeven [4]</li>
+<li>Neerzetten [2]</li>
+<li>Kwijtraken [6]</li>
+<li>Weggooien [3]</li>
+<li>Recyclen</li>
+<li>Vervangen</li>
+<li>Vasthouden [9]</li>
 </ul>
 
-*Location, Alphabet, Time, Category, Hierarchy 
+Ook was de bedoeling dat je 9 woorden rangschikte op basis van eigen voorkeur. en het woord wat het meest terug koppelde naar jou voorwerpen dat was je werkwoord voor je feature. In mijn geval was dat `'Meenemen'`. 
+
+**Location, Alphabet, Time, Category, Hierarchy*
 </p>
 </section>
 
-### Expositie V1
+### Eerste Expositie
+<section>
+Daarna moesten we in korte tijd een idee bedenken voor onze feature en die exposeren in een halve week.
+
+Na wat nadenken over een leuke feature met mijn woord dacht ik aan hoe mensen al de hele week onhandig grote voorwerpen meesleurde voor Project Play waarmee ze uiteindelijk problemen overkwamen zoals het uberhaubt meenemen van de objecten, het overkomen van schaamte en het groeien van hun zelfverzekerdheid. Ook raakte mensen geïnspireerd van andere hun objecten. Ik was erg geïnspireerd door hoe mensen omgingen en reageerde op deze uber simpele maar zeer effectieve opdracht van het meenmen van onhandige voorwerpen.
+
+En dat bracht mij op het idee van een inventory system waarmee je 'Objecten' in de game kan meenemen zo groot als je wilt, wat je maar wilt maar je mag maar 1 'Object' per keer meenemen. Ik dacht na over hoe je dit zou kunnen toepassen in de game-space en bedacht dat je bepaalde puzzels op meerdere manieren kon oplossen als je 'alles' mee kon nemen. Ik voelde me erg goed bij dit concept en bedacht dat dit ook wel goed te maken was met mijn huidige game-development kennis dus ik ben bij dit idee gebleven voor heel Project Play.
+</section>
+
+<section>
+<p>
+Ik schetste mijn idee op papier en maakte een aantal slides met het process. dit alles wer simplistisch ge-exposeert in de GI-space met mijn 12 objecten.
+<img src="https://github.com/Bob-Hoogenboom/Project-Play/assets/55579218/0181d920-f4a2-4f33-89ba-51b5be70c102" width= 40%>
+
+</p>
+</section>
 
 ## 💻Iteratie #1:
 
