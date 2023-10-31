@@ -1,30 +1,29 @@
-## Eerste weken van Project Play:
+## Eerste week van Project Play:
 
+### Vergaringen:
 <section>
 <P>
 De eerste dag van Project Play hadden we verschillende opdrachten waaronder het zoeken naar 12 items. Ikzelf vond:
 <ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>💍 Rode rubberen 'Nike' armband</li>
+<li>💍 Kralen armband met 'Sister' erop</li>
+<li>🦆 Blauw badeendje</li>
+<li>🥤 Stalen mok met 'Bratislava' erop</li>
+<li>🚨 Rood fietslampje</li>
+<li>🧶 Groene tierap</li>
+<li>🔑 Inbussleutel</li>
+<li>🪶 Klein veertje</li>
+<li>🍪 Zak koekjes</li>
+<li>🧃 Blauw 'Pepsi' blikje</li>
+<li>🔌 Scart blokje</li>
+<li>🍺 Bierdopje</li>
 </ul>
+<img src= "https://github.com/Bob-Hoogenboom/Project-Play/assets/55579218/ea3c643a-9155-4ae5-a130-8a9bbdee7abf" width = 50%>
 </p>
-</section>
 
-<p>
+### Werkwoord
 
-<ul>
-<li>How did i come up with my feature?</li>
-<li>What were the steps leading up to this feature?</li>
-</ul>
-</p>
+### Expositie V1
 
 ## 💻Iteratie #1:
 
