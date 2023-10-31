@@ -19,3 +19,7 @@ Dit keer had ik mijn idee al iets uitgewerkt in Unity 3D en kort na deze meeting
 Deze meeting was niet iedereen aanwezig Jess had zich verslapen dus was niet optijd voor de meeting en Laurens was ziek maar wel online beschikbaar. Grotendeels van ons gropje had nu al een eerste of tweede itteratie die we aan elkaar konden laten zien en spelen. Ik had mijn itteratie een beetje gepolished en gepresenteert aan de andere die weinig toe te voegen hadden naast dat ik er gewoon een klein level/scenario omheen moest maken en misschien de feature zelf even te verbeteren.
 
 /*🛑plak visual gepolishte eerste itteratie*/
+
+
+## Meeting 4 [fisiek]
+### Vrijdag 27-10 12:00
