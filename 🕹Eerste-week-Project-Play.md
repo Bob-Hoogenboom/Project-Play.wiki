@@ -91,9 +91,8 @@ En dat bracht mij op het idee van een inventory system waarmee je 'Objecten' in 
 <section>
 <p>
 Ik schetste mijn idee op papier en maakte een aantal slides met het process. dit alles wer simplistisch ge-exposeert in de GI-space met mijn 12 objecten.
-<img src="https://github.com/Bob-Hoogenboom/Project-Play/assets/55579218/0181d920-f4a2-4f33-89ba-51b5be70c102" width= 40%>
-
 </p>
+<img src="https://github.com/Bob-Hoogenboom/Project-Play/assets/55579218/0181d920-f4a2-4f33-89ba-51b5be70c102" width= 40%>
 </section>
 
 
