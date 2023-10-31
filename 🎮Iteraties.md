@@ -13,6 +13,12 @@ door middel vanm Cinemachine en de simpele ingebouwde character controller van U
 
 <img src="https://github.com/Bob-Hoogenboom/Project-Play/assets/55579218/aa289310-abe5-4d60-a7b8-7d0548b27e53" width = 75%>
 
-<p>
+## 💻Iteratie #3:
 
+<p>
+De derde en laatste Iteratie was vrij klein. ik had vorige buddy meeting veel feedback gekregen voor wat tweaks die ik heb uitgevoerd. Zelf heb ik daarbij ook nog wat feedback effecten toegevoegd zodat er wat meer leven in het oppakken en neerzetten van objecten zit.
 </p>
+
+<img src="https://github.com/Bob-Hoogenboom/Project-Play/assets/55579218/ab1ce95b-2304-41b7-ba51-272fa57cbea7" width = 75%>
+
+
