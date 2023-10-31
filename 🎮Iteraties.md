@@ -11,7 +11,7 @@ voor deze nieuwe iteratie wilde ik de beweging van de speler verbeteren zodat mi
 door middel vanm Cinemachine en de simpele ingebouwde character controller van Unity kwam dit vrij gauw tot stand en bij [buddy meeting 4](https://github.com/Bob-Hoogenboom/Project-Play/wiki/Buddy-Groep--Meetings#meeting-4-fisiek) had ik wat bugs gefixed en de hele mechanic van dingen oppakken en meenemen naar een andere plek volledig tot stand gebracht.
 </p>
 
-<img src= 💀 >
+<img src="https://github.com/Bob-Hoogenboom/Project-Play/assets/55579218/aa289310-abe5-4d60-a7b8-7d0548b27e53" width = 75%>
 
 <p>
 
